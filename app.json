@@ -7,6 +7,12 @@
     "userInterfaceStyle": "light",
     "android": {
       "package": "com.ar.roomstudio"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "80e7ba72-2a91-496c-a99a-0599b12ccebf"
+      }
+    },
+    "owner": "yordi_t"
   }
 }
