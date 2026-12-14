@@ -3,7 +3,7 @@
     "name": "Ar",
     "slug": "ar-room-studio",
     "version": "0.1.0",
-    "orientation": "portrait",
+    "orientation": "landscape",
     "userInterfaceStyle": "light",
     "android": {
       "package": "com.ar.roomstudio"
